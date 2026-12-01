@@ -172,4 +172,4 @@ cv::VideoCapture cap(R"(D:/opencv007/outpost.avi)");
 
 ## 许可
 
-建议按需添加开源许可证（如 MIT）。若未添加，默认保留所有权利。
+默认保留所有权利。
